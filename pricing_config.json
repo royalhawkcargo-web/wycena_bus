@@ -1,0 +1,40 @@
+{
+  "diesel_price_eur_l": 1.70,
+
+  "vehicle_types": {
+    "Standard": {
+      "consumption_l_100": 14.0,
+      "fixed_eur_km": 0.28,
+
+      "max_payload_kg": 1200,
+      "max_volume_m3": 25.7,
+      "max_ldm": 4.2
+    }
+  },
+
+  "driver_pricing": {
+    "mode": "mixed",
+    "day_rate_eur": 150,
+    "km_per_day": 700,
+    "hours_per_day": 10
+  },
+
+  "margins": {
+    "min": 0.10,
+    "target": 0.20,
+    "high": 0.30
+  },
+
+  "partial_load_pricing": {
+    "alpha": 1.0,
+    "min_charge_eur": 120
+  },
+
+  "surcharges_eur": {
+    "weekend": 80,
+    "night": 60,
+    "express": 120,
+    "risk_client": 100,
+    "extra_stop": 25
+  }
+}
